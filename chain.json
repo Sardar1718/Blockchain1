@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "header": {
+        "number": 0,
+        "timestamp": 1797786763,
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "merkle_root": "4e17811011ec217ac84a9e037a82758a7de318342886a88a37ebabf90f52af73",
+        "miner": "Genesis",
+        "nonce": 0
+      },
+      "records": [
+        "Genesis block"
+      ],
+      "hash": "c3a8d7203f94dfa06482b28cdbf60519f1b2351973fdbcd2436c7bb8f0397a2d"
+    },
+    {
+      "header": {
+        "number": 1,
+        "timestamp": 1797787149,
+        "previous_hash": "c3a8d7203f94dfa06482b28cdbf60519f1b2351973fdbcd2436c7bb8f0397a2d",
+        "merkle_root": "68015247c3b0a3cc5c1044e34f59f8fb940313d1a91d077b20d7dfa8bfbea81f",
+        "miner": "Danial",
+        "nonce": 324
+      },
+      "records": [
+        "Reward -> Danial: 50",
+        "Alice -> Bob: 30",
+        "Bob -> Carol: 20",
+        "Carol -> Alice: 10",
+        "Alice -> Bob: 30",
+        "Bob -> Carol: 20"
+      ],
+      "hash": "0054506af6ec5efeb4bcac5840cfddea3f2cbeb67831bffe81b2fa1dec1960b0"
+    }
+  ],
+  "waiting": []
+}

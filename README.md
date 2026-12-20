@@ -67,7 +67,7 @@ Bob -> Carol: 20
 Carol -> Alice: 10
 ```
 
-prompts: not used.
+prompts: not used. but some part of report only.
 
 ## Disclaimer
 

@@ -67,6 +67,8 @@ Bob -> Carol: 20
 Carol -> Alice: 10
 ```
 
+prompts: not used.
+
 ## Disclaimer
 
 This project is created for educational purposes only.

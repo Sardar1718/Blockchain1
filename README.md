@@ -262,3 +262,5 @@ This project demonstrates the fundamental principles of blockchain technology an
 ## Author
 
 Amangeldin Sardar — SE-2511
+
+prompts:report and part of readme only.
